@@ -222,3 +222,30 @@ Once your pod is up and running, run the port-forward to expose the service
 ```bash
 kubectl port-forward service/<service_name> 5000:5000
 ```
+
+---
+## NextOps Repository Onboarding
+
+> Branch: `nextops/onboarding-python-k8s-monitoring-app-1788019512288` | Language: `python` | Cluster: `nextops-dev-aks` | Environment: `dev`
+
+### Compliance Status
+
+- Dockerfile: ✅ Found
+- Helm chart: 🆕 Generated
+- CI workflow: 🆕 Generated
+- CD workflow: 🆕 Generated
+- environments.yaml: 🆕 Generated
+
+### Generated Files
+
+- `helm/python-k8s-monitoring-app/Chart.yaml`
+- `helm/python-k8s-monitoring-app/values.yaml`
+- `helm/python-k8s-monitoring-app/templates/deployment.yaml`
+- `helm/python-k8s-monitoring-app/templates/service.yaml`
+- `.github/workflows/ci.yml`
+- `.github/workflows/cd.yml`
+- `environments.yaml`
+
+### Action Required
+
+Search for `TODO: UPDATE_REQUIRED` in the generated files and update each placeholder with your application-specific values.

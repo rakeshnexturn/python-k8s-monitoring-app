@@ -1,0 +1,26 @@
+replicaCount: 1
+
+image:
+  repository: # TODO: UPDATE_REQUIRED — Set your container registry and image name (e.g. myregistry.azurecr.io/myimage)
+  tag: latest
+  pullPolicy: Always
+
+service:
+  type: ClusterIP
+  port: 8000
+
+ingress:
+  enabled: true
+  host: # TODO: UPDATE_REQUIRED — Set the ingress hostname for dev
+
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+env:
+  - name: NODE_ENV
+    value: "dev"
